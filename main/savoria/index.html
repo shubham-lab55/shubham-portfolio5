@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Savoria — A Taste Worth Remembering</title>
+
+    <meta name="description" content="Discover Savoria, where exceptional flavors meet unforgettable dining.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#" class="logo">savoria<span>.</span></a>
+
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">Our Story</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" id="cart-button">
+            Cart <span id="cart-count">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+            ☰
+        </button>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                ✦ &nbsp; FRESHLY MADE. BEAUTIFULLY SERVED.
+            </span>
+
+            <h1>
+                A taste<br>
+                worth <span>remembering.</span>
+            </h1>
+
+            <p>
+                Crafted with passion, served with love.
+                Discover food that turns ordinary moments
+                into something special.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">
+                    Explore Menu ↗
+                </a>
+
+                <a href="#about" class="btn btn-secondary">
+                    Our Story
+                </a>
+            </div>
+
+            <div class="hero-info">
+                <div>
+                    <strong>4.9/5</strong>
+                    <span>Guest rating</span>
+                </div>
+
+                <div>
+                    <strong>Fresh daily</strong>
+                    <span>Quality ingredients</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
+                alt="Elegant restaurant dining atmosphere"
+            >
+
+            <div class="image-label">
+                <span>THE SAVORIA EXPERIENCE</span>
+                <strong>Good food. Good mood.</strong>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-header">
+            <div>
+                <span class="eyebrow">OUR SELECTION</span>
+                <h2>Made to <span>delight.</span></h2>
+            </div>
+
+            <p>
+                Every dish has a story.
+                Find your next favorite.
+            </p>
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="starters">Starters</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+            <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+
+
+        <!-- MENU PRODUCTS -->
+        <div class="menu-grid" id="menu-grid"></div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85"
+                alt="Beautifully prepared restaurant meal"
+                loading="lazy"
+            >
+        </div>
+
+        <div class="about-content">
+
+            <span class="eyebrow">OUR STORY</span>
+
+            <h2>More than food.<br><span>It's an experience.</span></h2>
+
+            <p>
+                At Savoria, we believe great food brings people together.
+                From thoughtfully selected ingredients to the final presentation,
+                every detail is designed to create moments worth sharing.
+            </p>
+
+            <p>
+                Whether it's a casual dinner, a celebration, or simply a craving
+                for something extraordinary, there's always a seat waiting for you.
+            </p>
+
+            <a href="#menu" class="btn btn-primary">
+                Discover our menu ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="cta-section">
+
+        <span class="eyebrow">YOUR TABLE IS WAITING</span>
+
+        <h2>Good food is always<br> a <span>good idea.</span></h2>
+
+        <p>Make today a little more delicious.</p>
+
+        <a href="#menu" class="btn btn-primary">
+            Explore dishes ↗
+        </a>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <footer id="contact">
+
+        <div class="footer-top">
+
+            <div>
+                <a href="#home" class="logo">savoria<span>.</span></a>
+
+                <p>
+                    A taste worth remembering.<br>
+                    Made with passion, served with love.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">Our Story</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Savoria. Demo restaurant website.</p>
+            <p>Designed with care.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- CART PANEL -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <aside class="cart-panel" id="cart-panel">
+
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cart-total">₹0</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkout-btn">
+                Place Demo Order
+            </button>
+
+            <p class="demo-note">
+                Demo only — no real order or payment will be processed.
+            </p>
+        </div>
+
+    </aside>
+
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
